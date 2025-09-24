@@ -1,13 +1,13 @@
 module apb_master
 #(
- parameter                    RD_FLAG            = 8'b0  ,
- parameter                    WR_FLAG            = 8'b1  ,
- parameter                    RW_WIDTH           = 8     ,
- parameter                    ADDR_WIDTH         = 32    ,
- parameter                    DATA_WIDTH         = 32    ,
- parameter                    CMD_WIDTH          = RW_WIDTH   +
+    parameter                           RD_FLAG                     = 8'b0                 ,
+    parameter                           WR_FLAG                     = 8'b1                 ,
+    parameter                           RW_WIDTH                    = 8                    ,
+    parameter                           ADDR_WIDTH                  = 32                   ,
+    parameter                           DATA_WIDTH                  = 32                   ,
+    parameter                           CMD_WIDTH                   = RW_WIDTH   +         
                                                    ADDR_WIDTH +
-                                                   DATA_WIDTH   //72
+                                                   DATA_WIDTH       //72
 )(
 //-- system signal
  input                        clk                 ,

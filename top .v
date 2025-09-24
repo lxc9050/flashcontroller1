@@ -7,7 +7,7 @@ prdata,
 mosi,
 miso
 );
-  
+//端口声明
 input clk;
 input prst_n_i;
 input wire [71:0]cmd_i;
