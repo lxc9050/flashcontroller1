@@ -1,3 +1,14 @@
+//======================================================
+// Copyright © 2018 Deepcreatic Technologies Co.Ltd
+// All rights reserved
+//--------------------------------------------------------------------------------------------
+// File Name ：top .v
+// Author ：caixiaolong
+// Creat Date ：09/29/2018 03:35:03 AM
+// Version ：1.0
+// Function Description ：
+//   顶层模块，负责连接各子模块
+//======================================================
 module top (
 clk,
 prst_n_i,

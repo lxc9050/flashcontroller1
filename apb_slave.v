@@ -1,3 +1,14 @@
+//======================================================
+// Copyright © 2018 Deepcreatic Technologies Co.Ltd
+// All rights reserved
+//--------------------------------------------------------------------------------------------
+// File Name ：apb_slave.v
+// Author ：caixiaolong
+// Creat Date ：2025-10-03
+// Version ：1.0
+// Function Description ：
+//   APB从属模块
+//======================================================
 module apb_slave (
     clk,
     PCLK,

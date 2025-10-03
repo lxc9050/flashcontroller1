@@ -1,3 +1,14 @@
+//======================================================
+// Copyright © 2018 Deepcreatic Technologies Co.Ltd
+// All rights reserved
+//--------------------------------------------------------------------------------------------
+// File Name ：clk.v
+// Author ：caixiaolong
+// Creat Date ：2025-10-03
+// Version ：1.0
+// Function Description ：
+//   时钟分频模块
+//======================================================
 module clk (
     clk,
     PRESETn,
